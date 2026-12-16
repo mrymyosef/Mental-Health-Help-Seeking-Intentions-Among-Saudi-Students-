@@ -27,4 +27,4 @@ Survey of 196 Saudi students studying in the United States (`mental health.sav`,
 <img width="468" height="217" alt="Summary figure" src="https://github.com/user-attachments/assets/b14d0ece-4ee1-4d90-af67-0d26f1902e44" />
 
 ## Author
-Maryam Alburai, MSc Mathematics & Statistics ([github.com/mrymyosef](https://github.com/mrymyosef))
+Maryam Alburai, MSc Mathematics ([github.com/mrymyosef](https://github.com/mrymyosef))
